@@ -1,0 +1,15 @@
+{
+  "id": "c-319a13cc",
+  "board_id": "board-method-peg-ca",
+  "column_id": "done",
+  "title": "Синтез ПУ с удлинением PEG-CA без нейтрализации",
+  "description": "полиуретановый полимер как",
+  "tags": [],
+  "depends_on": [],
+  "linked_node_id": null,
+  "created_at": "2026-12-15T19:17:09Z",
+  "updated_at": "2026-12-15T20:24:44Z",
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "method-peg-ca"
+}
